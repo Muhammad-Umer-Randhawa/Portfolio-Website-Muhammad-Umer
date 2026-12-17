@@ -145,15 +145,15 @@ a:focus-visible {
 
 .hero h1 {
   font-family: var(--font-display);
-  font-size: clamp(2.25rem, 5.4vw, 4.5rem);
+  font-size: clamp(1.55rem, 3.4vw, 3rem);
   font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.035em;
+  line-height: 1.18;
+  letter-spacing: -0.03em;
   max-width: 1050px;
   background: var(--nb-surface);
   border: var(--nb-border);
   box-shadow: var(--nb-shadow);
-  padding: clamp(1.75rem, 4vw, 3.25rem);
+  padding: clamp(1.5rem, 4vw, 3rem);
 }
 
 .hero h1 em {
